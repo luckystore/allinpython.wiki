@@ -8,8 +8,13 @@ Day1
 
 **Types of ML**
 
-Supervised Learning
-Unsupervised Learning
-Reinforcement learning 
+Supervised Learning   (Learning with some data set )
+Unsupervised Learning  ( Discovering patterns unlabeled data )
+Reinforcement learning   ( Feed back based learning patterns)
+
+** SL vs Reinforcement **
+   
+   
+
 
      
