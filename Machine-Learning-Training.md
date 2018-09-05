@@ -15,7 +15,12 @@ Reinforcement learning   ( Feed back based learning patterns)
 ** SL vs Reinforcement **
    it works based on feedback
 
-Python - 
+Supervised Learning 
+    1. Regression - Linear Regression, Logistic 
+    2. Classification - Decision Tree, K- Means clusterning
+
+Linear Regression
+   
    
 
 
