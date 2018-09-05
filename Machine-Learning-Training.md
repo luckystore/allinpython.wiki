@@ -8,7 +8,7 @@ Day1
 
 **Types of ML**
 
-Supervised Learning   (Learning with some data set )
+Supervised Learning   (Learning with some data set )(linear regression,logistic regression,decision tree,SVM,Naive Bayes,KNN,K-Means, Random forest,Dimension)
 Unsupervised Learning  ( Discovering patterns unlabeled data )
 Reinforcement learning   ( Feed back based learning patterns)
 
