@@ -13,7 +13,9 @@ Unsupervised Learning  ( Discovering patterns unlabeled data )
 Reinforcement learning   ( Feed back based learning patterns)
 
 ** SL vs Reinforcement **
-   
+   it works based on feedback
+
+Python - 
    
 
 
