@@ -5,7 +5,11 @@ Day1
      Augmented reality
       
 * Diagnosis(AI)
-* 
-* 
+
+**Types of ML**
+
+Supervised Learning
+Unsupervised Learning
+Reinforcement learning 
 
      
